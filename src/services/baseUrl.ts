@@ -103,7 +103,7 @@ function stripEndpointPath(pathname: string, formatPath: string): { path: string
  * The Base URL to start from when the user hasn't picked one.
  *
  * On a loopback host, guess the Manifest dev backend on :3001. Wingman is a
- * Manifest gateway tester first, so that's the useful default for `npm run
+ * Manifest tester first, so that's the useful default for `npm run
  * dev`. What it must never do is return Wingman's *own* origin, which the
  * previous port-passthrough did for any port other than 3000/3002. That was
  * worse than an unhelpful default: Wingman's SPA fallback answers the health

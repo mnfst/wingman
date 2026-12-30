@@ -174,7 +174,7 @@ export function createAppState() {
 
   // Pick a provider preset: switch to its wire format and, for a concrete
   // provider, fill the base URL + a usable default model. Selecting "Custom /
-  // Manifest" resets to the Manifest gateway defaults (base URL pre-filled, the
+  // Manifest" resets to the Manifest defaults (base URL pre-filled, the
   // `auto` router model). The field stays free-text for a BYO endpoint. The
   // API key needs no handling here: it's derived from the active provider.
   const selectProvider = (id: string) => {

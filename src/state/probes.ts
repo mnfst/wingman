@@ -21,7 +21,7 @@ export function createProbes(d: Deps) {
   const [healthStatus, setHealthStatus] = createSignal<HealthStatus>({ kind: 'idle' });
   const [modelList, setModelList] = createSignal<string[]>([]);
 
-  // Only formats that expose a health path (the Manifest gateway's
+  // Only formats that expose a health path (Manifest's
   // `/api/v1/health`) get probed. Public provider APIs have no such endpoint,
   // so probing one would 404 and show a "unreachable" that isn't true.
   createEffect(() => {
