@@ -26,7 +26,7 @@ function looksLikeHtml(contentType: string | null, body: string): boolean {
  * Probe a gateway's health endpoint to give the connection bar a live badge.
  *
  * The health path is rooted at the *origin* (`{origin}/api/v1/health` is where
- * a Manifest gateway serves it), not under whatever path the base URL carries.
+ * Manifest serves it), not under whatever path the base URL carries.
  * That used to be done with `new URL(path, base)`, which silently discarded the
  * base path, so a base of `…/v1` probed the right health endpoint, went green,
  * and then the send 404'd against `…/v1/v1/chat/completions`. The badge now

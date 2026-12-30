@@ -122,7 +122,7 @@ describe('readApiKeys', () => {
 
 describe('resolveInitialProvider', () => {
   // The dashboard drawer passes ?baseUrl=; that endpoint is by definition a
-  // Manifest gateway, not one of the public presets.
+  // Manifest instance, not one of the public presets.
   it('forces Custom when an embed supplies a base URL', () => {
     writeStorage(STORAGE.provider, 'openai');
     expect(resolveInitialProvider('https://gw.example.com')).toBe('custom');
@@ -211,7 +211,7 @@ describe('providerForBaseUrl', () => {
 });
 
 describe('resolveBootState', () => {
-  it('starts on Custom pointed at the Manifest gateway', () => {
+  it('starts on Custom pointed at Manifest', () => {
     expect(resolveBootState()).toEqual({
       providerId: 'custom',
       baseUrl: MANIFEST_BASE_URL,

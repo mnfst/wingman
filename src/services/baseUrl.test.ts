@@ -145,7 +145,7 @@ describe('defaultBaseUrl', () => {
   const at = (hostname: string, port: string, protocol = 'http:') =>
     defaultBaseUrl({ protocol, hostname, port });
 
-  it('points at the Manifest dev gateway from a loopback host', () => {
+  it('points at the Manifest dev backend from a loopback host', () => {
     expect(at('localhost', '3002')).toBe('http://localhost:3001');
     expect(at('127.0.0.1', '3000')).toBe('http://127.0.0.1:3001');
   });

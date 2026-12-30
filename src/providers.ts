@@ -24,7 +24,7 @@ export interface Provider {
   name: string;
   /**
    * Base URL Wingman points at. Empty string marks the "Custom" preset: the
-   * user types their own host (a Manifest gateway or any OpenAI-compatible
+   * user types their own host (a Manifest instance or any OpenAI-compatible
    * endpoint) and the Base URL field stays fully free-text.
    */
   baseUrl: string;
@@ -50,8 +50,8 @@ export interface Provider {
 export const DEFAULT_PROVIDER_ID = 'custom';
 
 /**
- * Canonical Manifest Cloud gateway. Pre-filled as the default Base URL on the
- * hosted app so the primary use case (testing a Manifest gateway) works
+ * Canonical Manifest Cloud URL. Pre-filled as the default Base URL on the
+ * hosted app so the primary use case (testing Manifest) works
  * without typing (or mistyping) the host. Note it's `app.manifest.build`, not
  * `api.manifest.build`: the latter has no TLS cert. This host speaks the
  * OpenAI/Anthropic-compatible wire format (`{host}/v1/chat/completions`,
@@ -64,10 +64,10 @@ export const PROVIDERS: readonly Provider[] = [
     id: 'custom',
     name: 'Custom / Manifest',
     baseUrl: '',
-    baseUrlLabel: 'Your Manifest gateway or any base URL',
+    baseUrlLabel: 'Your Manifest URL or any base URL',
     formatId: 'openai-chat',
     icon: '/icons/providers/manifest.svg',
-    subtitle: 'Point at a Manifest gateway or any OpenAI-compatible endpoint',
+    subtitle: 'Point at Manifest or any OpenAI-compatible endpoint',
     apiKeyPlaceholder: 'mnfst_...',
     defaultModel: 'auto',
   },

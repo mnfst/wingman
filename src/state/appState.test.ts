@@ -27,7 +27,7 @@ describe('provider presets', () => {
     });
   });
 
-  // Returning to Custom means "back to the Manifest gateway", not "keep the
+  // Returning to Custom means "back to Manifest", not "keep the
   // last provider's host with a Custom label on it".
   it('returns to the Manifest defaults when Custom is picked again', () => {
     withState((s) => {
