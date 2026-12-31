@@ -163,7 +163,7 @@ describe('defaultBaseUrl', () => {
     expect(at('localhost', '3001')).toBe(MANIFEST_BASE_URL);
   });
 
-  it('uses Manifest Cloud from a public host', () => {
+  it('uses the local Manifest address from a public host', () => {
     expect(at('wingman.manifest.build', '', 'https:')).toBe(MANIFEST_BASE_URL);
   });
 
