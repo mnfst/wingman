@@ -50,14 +50,14 @@ export interface Provider {
 export const DEFAULT_PROVIDER_ID = 'custom';
 
 /**
- * Canonical Manifest Cloud URL. Pre-filled as the default Base URL on the
- * hosted app so the primary use case (testing Manifest) works
- * without typing (or mistyping) the host. Note it's `app.manifest.build`, not
- * `api.manifest.build`: the latter has no TLS cert. This host speaks the
+ * Address of a Manifest installed with Docker on this machine. Pre-filled as
+ * the default Base URL on the hosted app so the primary use case (testing
+ * Manifest) works without typing the host. Manifest speaks the
  * OpenAI/Anthropic-compatible wire format (`{host}/v1/chat/completions`,
- * `{host}/v1/messages`). Source: manifest.build llms.txt.
+ * `{host}/v1/messages`). An install on a server, or an existing Manifest Cloud
+ * account (`https://app.manifest.build`), is typed in the Base URL field.
  */
-export const MANIFEST_BASE_URL = 'https://app.manifest.build';
+export const MANIFEST_BASE_URL = 'http://localhost:2099';
 
 export const PROVIDERS: readonly Provider[] = [
   {

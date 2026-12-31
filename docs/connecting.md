@@ -2,7 +2,7 @@
 
 ## The connection bar
 
-- **Provider preset** picks a provider (OpenAI, Anthropic, Mistral, Groq, …) and auto-fills its base URL and wire format. The default, **Custom / Manifest**, pre-fills Manifest Cloud (`https://app.manifest.build`). Editing the Base URL by hand switches the pill back to Custom.
+- **Provider preset** picks a provider (OpenAI, Anthropic, Mistral, Groq, …) and auto-fills its base URL and wire format. The default, **Custom / Manifest**, pre-fills the address of a Manifest installed with Docker on your machine (`http://localhost:2099`). Editing the Base URL by hand switches the pill back to Custom.
 - **Format** is the wire protocol: OpenAI Chat Completions (`/v1/chat/completions`), OpenAI Responses (`/v1/responses`), or Anthropic Messages (`/v1/messages`). It decides the endpoint path, auth scheme, body shape, and how the response is parsed.
 - **Base URL**, e.g. `https://your-manifest.example.com`, `https://api.openai.com`, or `http://localhost:3001`. Wingman appends the format's path and shows the resolved endpoint under the bar whenever normalisation changed what you typed. Pasting a full endpoint or a base ending in `/v1` is fine: the duplicate is stripped rather than producing `/v1/v1/chat/completions`. A missing scheme is filled in (`http://` for loopback hosts, `https://` otherwise).
 - **API key** becomes `Authorization: Bearer` for OpenAI-style formats and `x-api-key` for Anthropic. Keys are kept per provider, so switching preset shows that provider's own key and switching back restores it.
